@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="utility.css">
+</head>
+
+<body>
+    <section id="home-section" class="flex">
+        <div id="leftSection" class="left-section border">
+
+            <ul class="nav-left bg-black">
+                <img id="cross" class="icon invert" src="svg/cross.svg" alt="cross">
+                <a href="#home-section">
+                    <li id="logo"><img src="svg/logo.svg" alt="Spotify" class="invert"></li>
+                </a>
+                <li><img src="svg/home.svg" alt="home" class="icon invert">
+                    <span>Home</span>
+                </li>
+                <li><span class="material-symbols-outlined icon">
+                        search
+                    </span>Search</li>
+            </ul>
+
+            <div class="library border flex column bg-black">
+                <div class="library-head flex  content-center padding ">
+                    <div class="library-icon flex content-center pointer">
+                        <img src="svg/library-icon.svg" alt="" class="icon invert">
+                        <span>Your Library</span>
+                    </div>
+                    <img src="svg/add-icon.svg" alt="add" class="icon invert">
+                </div>
+                <div id="Mysongs" class="mySongs border flex content-center column">
+                    <!-- <div class="song border bg-grey2" >
+                        <img class="music-bar" src="svg/music-bars.svg" alt="">
+                        <div  class="songName">
+                            ffdsfdfdsfdsfdsfdff
+                        </div>
+
+                        <img class="song-play" src="svg/play.svg" alt="play">
+
+                    </div> -->
+
+                </div>
+
+
+
+                <div class="create-library flex  padding bg-grey">
+                    <h3>Create Your First Playlist</h3>
+                    <h5>It's easy we will help you</h5>
+                    <button class="btn" id="create-playlist">Create Playlist</button>
+                </div>
+                <div class="podcasts flex bg-grey padding column">
+                    <h3>Let's find some podcasts to follow</h3>
+                    <h5>We'll keep you updated on new episodes</h5>
+                    <button class="btn" id="browse-podcasts">Browse podcasts</button>
+                </div>
+
+
+
+
+            </div>
+            <footer class="flex bg-black">
+                <div>Legal</div>
+                <div>Privacy Center</div>
+                <div>Privacy Policy</div>
+                <div>Cookies</div>
+                <div>About Ads</div>
+                <div>Accessibility</div>
+                <div>Notice at collection</div>
+
+
+            </footer>
+        </div>
+        <div class="right-section border flex column">
+            <div class="nav-right bg-black flex">
+                <div class="arrows flex ">
+                    <img id="hamburger" class="icon" src="svg/hamburger.svg" alt="hamburger">
+                    <img class="icon  invert" src="svg/left-arrow copy.svg" alt="backward">
+                    <img class="icon invert" src="svg/right-arrow.svg" alt="forward">
+                </div>
+                <ul class="flex">
+                    <li><button id="sign-up" class="btn">Sign up</button></li>
+                    <li><button id="login" class="btn">Log in</button></li>
+                </ul>
+            </div>
+            <div class="spotify-playlists bg-grey2 flex column">
+                <div class="playlist-head flex items-center justify-space-between ">
+                    <h2>Spotify Playlists</h2>
+                    <span>show all</span>
+                </div>
+                <div class="playlists border flex">
+                    
+                </div>
+
+
+
+
+            </div>
+            <div class="player flex column">
+                <div class="playerItems">
+                    <div id="songInfo"></div>
+                    <div class="play-buttons flex">
+                        <img id="previous" class="pointer" src="svg/previous.svg" alt="previous">
+                        <img id="playButton" class="pointer" src="svg/play-button.svg" alt="play">
+                        <img id="next" class="pointer" src="svg/next.svg" alt="next">
+                    </div>
+                    <div class="playerVol flex">
+                        <div id="volumeBox" class="flex">
+                            <img src="svg/volume.svg" alt="volume" class=" icon" id="volumeButton">
+                            <!-- <input id="volumeBar" class="pointer" type="range" name=""> -->
+                            <div class="VolValue"></div>
+                        </div>
+                        
+                        <div id="songDuration"></div>
+                    </div>
+
+
+                </div>
+
+
+
+
+                <div id="seekBar" class="pointer">
+                    <div id="circle" class="pointer"></div>
+                </div>
+
+            </div>
+        </div>
+
+
+
+
+
+    </section>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
